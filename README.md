@@ -1,6 +1,13 @@
-# open-browser
+# open-browser: browser automation for AI agents, from the command line
 
-Give an agent a real Chrome session and one shell command per thing a browser can do.
+[![CI](https://github.com/SpaceCorps/open-browser/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/open-browser/actions/workflows/ci.yml)
+[![License: FSL-1.1-ALv2](https://img.shields.io/badge/license-FSL--1.1--ALv2-blue)](LICENSE)
+
+**open-browser gives an AI agent a real Chrome session and one shell command per thing a browser can
+do.** Log in once by hand, and the agent works in that session afterwards: clicking, typing, reading,
+downloading and taking screenshots.
+
+[What it is](#what-it-is) · [Actions](#actions) · [Sessions](#sessions) · [Automations](#automations) · [Requirements](#requirements) · [Safety](#safety)
 
 ```bash
 cargo install --git https://github.com/SpaceCorps/open-browser open-browser-cli
@@ -126,6 +133,14 @@ are building the UI.
 Agents are told to stop at a login wall rather than try credentials they were not given, and not to
 work around a CAPTCHA. Memory holds selectors and the shape of a flow, never credentials and never
 page content. Browser profiles are never committed.
+
+## Related projects
+
+- [open-agents](https://github.com/SpaceCorps/open-agents): one interface over seven coding-agent CLIs, with memory between runs
+- [open-apply](https://github.com/SpaceCorps/open-apply): run a job search with an AI agent
+- [Firecrawl CLI](https://github.com/SpaceCorps/Firecrawl-Cli): web scraping and crawling from the terminal
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
 
 ## Licence
 
