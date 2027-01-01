@@ -35,13 +35,13 @@ export default function App() {
   const running = runs.filter((run) => run.status === "running").length;
 
   return (
-    <div className="dark flex h-screen flex-col overflow-hidden">
-      <header className="flex shrink-0 items-center gap-4 border-b px-4 py-2">
+    <div className="flex h-dvh flex-col overflow-hidden">
+      <header className="flex shrink-0 flex-wrap items-center gap-2 border-b px-4 py-2 lg:gap-4">
         <h1 className="text-sm font-semibold tracking-tight">
           open<span className="text-muted-foreground">-browser</span>
         </h1>
 
-        <nav className="flex items-center gap-1">
+        <nav className="flex flex-wrap items-center gap-1 max-lg:order-last max-lg:w-full">
           {TABS.map(({ id, label, icon: Icon }) => (
             <button
               key={id}

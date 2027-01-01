@@ -43,7 +43,7 @@ export function Actions({ session }: { session: string }) {
   if (loading) return <Empty>Loading actions…</Empty>;
 
   return (
-    <div className="grid h-full grid-cols-[minmax(230px,300px)_1fr] gap-4 overflow-hidden">
+    <div className="grid h-full grid-cols-1 grid-rows-[minmax(0,2fr)_minmax(0,3fr)] gap-4 overflow-hidden md:grid-cols-[minmax(230px,300px)_minmax(0,1fr)] md:grid-rows-1">
       <Card className="flex min-h-0 flex-col overflow-hidden">
         <div className="relative border-b p-2">
           <Search className="text-muted-foreground pointer-events-none absolute top-1/2 left-4 size-3.5 -translate-y-1/2" />
